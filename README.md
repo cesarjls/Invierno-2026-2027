@@ -2,7 +2,7 @@
 
 Estudiante de 4to semestre **Ingeniería en Ciencia de Datos y Matemáticas (IDM)** en el Tecnológico de Monterrey, Campus Monterrey.
 Este repositorio reúne mis proyectos semanales y apuntes prácticos de estudio independiente del periodo invierno Diciembre 2026 – Febrero 2027.
-Busco oportunidades de *internship* o trbajos de medio tiempo en **Análisis de Datos**, **Data Science** o **Business Intelligence**.
+Busco oportunidades de *internship* o trabajos de medio tiempo en **Análisis de Datos**, **Data Science** o **Business Intelligence**.
 
 ---
 
