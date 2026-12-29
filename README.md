@@ -1,16 +1,8 @@
-# Portafolio Invierno 2027 — César Julián Leal Salazar
+# Portafolio Invierno 2026-2027 — César Julián Leal Salazar
 
-Estudiante de 4to semestre Ingeniería en Ciencia de Datos y Matemáticas (IDM) en el Tecnológico de Monterrey, Campus Monterrey.
-Este repositorio reúne mis proyectos semanales y apuntes prácticos de estudio independiente del periodo invierno 2026–2027.
-Busco oportunidades de *internship* o trbajos de medio tiempo en Análisis de Datos, Data Science o Business Intelligence.
-
-
-
-# Portafolio Invierno 2026–2027 — César Julián Leal Salazar
-
-Estudiante de **Ingeniería en Ciencia de Datos y Matemáticas (IDM)** en el Tecnológico de Monterrey, Campus Monterrey.
-Este repositorio reúne mis proyectos semanales y proyectos finales por materia de mi plan de estudio independiente de invierno (diciembre 2026 – febrero 2027).
-Busco oportunidades de *internship* en **Data Analytics**, **Data Science**, **Business Intelligence**, **Fintech** o **Consultoría**.
+Estudiante de 4to semestre **Ingeniería en Ciencia de Datos y Matemáticas (IDM)** en el Tecnológico de Monterrey, Campus Monterrey.
+Este repositorio reúne mis proyectos semanales y apuntes prácticos de estudio independiente del periodo invierno Diciembre 2026 – Febrero 2027.
+Busco oportunidades de *internship* o trbajos de medio tiempo en **Análisis de Datos**, **Data Science** o **Business Intelligence**.
 
 ---
 
