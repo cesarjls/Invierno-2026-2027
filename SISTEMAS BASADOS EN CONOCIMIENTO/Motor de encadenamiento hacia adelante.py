@@ -11,10 +11,10 @@ def pl_fc_entails(rules, facts, query):
     # 1. count[i]: cuántas premisas le faltan por confirmar a la regla i
     count = [len(premises) for premises, _ in rules]
 
-    # 2. inferred: evita procesar el mismo símbolo dos veces (evita ciclos)
+    # 2. inferred: evita procesar el mismo símbolo dos veces evitando ciclos
     inferred = set()
 
-    # 3. agenda (queue): cola de símbolos verdaderos por procesar
+    # 3. agenda: cola de símbolos verdaderos por procesar
     agenda = deque(facts)
 
     print(f"Hechos iniciales: {facts} | Consulta: {query}\n")
